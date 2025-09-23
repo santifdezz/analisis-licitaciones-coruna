@@ -10,24 +10,23 @@ Sistema avanzado de análisis y predicción para licitaciones públicas del **Ay
 
 ## 📋 Tabla de Contenidos
 
+
 1. [Instalación y Configuración](#instalación-y-configuración)
-2. [API REST](#api-rest)
-3. [Interfaz Visual Gradio](#interfaz-visual-gradio)
-4. [Consultas Inteligentes](#consultas-inteligentes)
-5. [Detección de Anomalías](#detección-de-anomalías)
-6. [Uso con Docker](#uso-con-docker)
-7. [Análisis de Datos](#análisis-de-datos)
-8. [Ejemplos Prácticos](#ejemplos-prácticos)
-9. [Contribuciones](#contribuciones)
+2. [Análisis de Datos con Notebooks](#análisis-de-datos-con-notebooks)
+3. [Ejemplos Prácticos](#ejemplos-prácticos)
+4. [Contribuciones](#contribuciones)
 
 ---
+
+git clone https://github.com/santifdezz/analisis-licitaciones-coruna.git
+cd analisis-licitaciones-coruna
 
 ## 🛠️ Instalación y Configuración
 
 ### Requisitos del Sistema
 - Python 3.8 o superior
-- Navegador Firefox (para scraping)
-- Geckodriver
+- Navegador Firefox (solo si se desea ejecutar el scraping)
+- Geckodriver (solo para scraping)
 - 4GB RAM mínimo
 
 ### Instalación Rápida
@@ -39,23 +38,44 @@ cd analisis-licitaciones-coruna
 
 # Crear entorno conda
 conda env create --file environment.yml
-conda activate licitaciones-coruna
-
-# Iniciar API
-python api_server.py
+conda activate tenders-analysis
 ```
+
 
 ### Dependencias Principales
 ```
-- selenium
-- pandas
-- scikit-learn
-- flask
-- sqlite3
-- matplotlib
-- seaborn
+selenium
+pandas
+scikit-learn
+sqlite3
+matplotlib
+seaborn
 ```
 ---
+
+
+## 📊 Análisis de Datos con Notebooks
+
+El análisis principal se realiza mediante los notebooks de Jupyter ubicados en la carpeta `notebooks/`. Estos notebooks permiten:
+
+- Limpieza y preprocesamiento de los datos de licitaciones
+- Análisis exploratorio y visualización
+- Modelado predictivo y detección de anomalías
+
+### ¿Cómo ejecutar los notebooks?
+
+1. Activa el entorno conda:
+	```bash
+	conda activate licitaciones-coruna
+	```
+2. Abre los notebooks con JupyterLab, VS Code o tu editor favorito:
+	```bash
+	# Usando JupyterLab
+	jupyter lab notebooks/
+	```
+	O simplemente abre los archivos `.ipynb` desde VS Code.
+3. Ejecuta las celdas siguiendo el orden del notebook para realizar el análisis completo.
+
 
 ## 📄 Licencia
 
