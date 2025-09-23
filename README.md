@@ -1,102 +1,74 @@
-# Análisis de Licitaciones Públicas en A Coruña
+# 🏛️ Sistema de Análisis Inteligente de Licitaciones Públicas - A Coruña
 
-Este proyecto tiene como objetivo realizar un análisis detallado de las licitaciones públicas del **Ayuntamiento de A Coruña**. Incluye herramientas de scraping para la extracción de datos desde el portal oficial de contratación del Estado, procesamiento y análisis de los datos obtenidos, y generación de visualizaciones para facilitar la comprensión de los resultados.
+Sistema avanzado de análisis y predicción para licitaciones públicas del **Ayuntamiento de A Coruña**. Incluye extracción automatizada de datos, análisis predictivo con machine learning, detección de anomalías y API REST para consultas inteligentes.
 
-## Tabla de Contenidos
+## 🚀 Características Principales
 
-1. [Descripción del Proyecto](#descripción-del-proyecto)
-2. [Flujo de Trabajo](#flujo-de-trabajo)
-3. [Requisitos](#requisitos)
-4. [Instalación](#instalación)
-5. [Uso](#uso)
-6. [Resultados](#resultados)
-7. [Contribuciones](#contribuciones)
-8. [Licencia](#licencia)
+- **🔍 Scraping Automatizado**: Extracción de datos desde el portal oficial de contratación
+- **📈 Análisis Comparativo**: Herramientas para análisis histórico y tendencias
 
----
 
-## Descripción del Proyecto
+## 📋 Tabla de Contenidos
 
-El proyecto consta de dos partes principales:
-
-1. **Scraping de Datos**: Utilizando Selenium, se extraen datos de licitaciones públicas del portal de contratación del Estado. Los datos incluyen información como el expediente, el objeto del contrato, el presupuesto base, el importe adjudicado, entre otros.
-
-2. **Análisis de Datos**: Los datos extraídos se procesan y analizan para identificar patrones, irregularidades y características clave de las licitaciones. Se generan gráficos y estadísticas descriptivas para facilitar la interpretación de los resultados.
+1. [Instalación y Configuración](#instalación-y-configuración)
+2. [API REST](#api-rest)
+3. [Interfaz Visual Gradio](#interfaz-visual-gradio)
+4. [Consultas Inteligentes](#consultas-inteligentes)
+5. [Detección de Anomalías](#detección-de-anomalías)
+6. [Uso con Docker](#uso-con-docker)
+7. [Análisis de Datos](#análisis-de-datos)
+8. [Ejemplos Prácticos](#ejemplos-prácticos)
+9. [Contribuciones](#contribuciones)
 
 ---
 
-## Flujo de Trabajo
+## 🛠️ Instalación y Configuración
 
-1. **Configuración del entorno**:
-   - Instalación de librerías necesarias como `pandas` y `selenium`.
-   - Configuración del navegador Firefox para la automatización.
-
-2. **Extracción de datos**:
-   - Navegación por el portal de contratación del Estado.
-   - Extracción de datos de licitaciones del Ayuntamiento de A Coruña.
-   - Captura de capturas de pantalla de los expedientes.
-
-3. **Procesamiento de datos**:
-   - Limpieza y normalización de los datos.
-   - Conversión de datos a un formato estructurado (DataFrame de pandas).
-   - Exportación de los datos a un archivo CSV.
-
-4. **Análisis de datos**:
-   - Comparación entre presupuesto base y adjudicación.
-   - Identificación de contratos con características atípicas.
-   - Análisis de participación de licitadores y procedimientos de contratación.
-
----
-
-## Requisitos
-
+### Requisitos del Sistema
 - Python 3.8 o superior
-- Navegador Firefox
-- Geckodriver (para Selenium)
+- Navegador Firefox (para scraping)
+- Geckodriver
+- 4GB RAM mínimo
 
-### Librerías de Python
+### Instalación Rápida
 
-- `selenium`
-- `pandas`
-- `matplotlib`
-- `seaborn`
-- `unicodedata`
-- `webdriver`
+```bash
+# Clonar repositorio
+git clone https://github.com/santifdezz/analisis-licitaciones-coruna.git
+cd analisis-licitaciones-coruna
+
+# Crear entorno conda
+conda env create --file environment.yml
+conda activate licitaciones-coruna
+
+# Iniciar API
+python api_server.py
+```
+
+### Dependencias Principales
+```
+- selenium
+- pandas
+- scikit-learn
+- flask
+- sqlite3
+- matplotlib
+- seaborn
+```
+---
+
+## 📄 Licencia
+
+Este proyecto está licenciado bajo la **Licencia MIT**. Consulta el archivo `LICENSE` para más detalles.
 
 ---
 
-## Instalación
+## 📞 Soporte
 
-1. Clona este repositorio:
-   ```bash
-   git clone https://github.com/santifdezz/analisis-licitaciones-coruna.git
-   cd analisis-licitaciones-coruna
-   ```
+- **Issues**: [GitHub Issues](https://github.com/santifdezz/analisis-licitaciones-coruna/issues)
 
-2. Instala las dependencias (o con un entorno conda utilizando los comandos en los notebooks):
-   ```bash
-   conda env create --file environment.yml
-   ```
-3. Asegúrate de tener Firefox y Geckodriver instalados y configurados en tu sistema.
+---
 
-## Uso
-1. Ejecuta el script de scraping para extraer los datos:
-   ```bash
-   python scrapping_licitaciones_coruna.py
-    ```
-2. Procesa y analiza los datos utilizando el cuaderno de análisis:
-   ```bash
-   python scrapping_licitaciones_coruna.ipynb
-   ```
-3. Los resultados se exportarán a un archivo CSV y se generarán gráficos para su interpretación.
+**🎯 Objetivo**: Promover la transparencia y eficiencia en la contratación pública mediante análisis de datos avanzado y tecnologías de inteligencia artificial.
 
-## Resultados
-El análisis realizado incluye:
-
- - Comparación entre presupuesto base y adjudicación.
- - Identificación de contratos con un solo licitador.
- - Análisis de contratos urgentes y su impacto en los costos.
- - Visualización de los procedimientos de contratación más comunes.
-
-## Licencia
-Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
+**📈 Impacto**: Herramienta para ciudadanos, investigadores y administraciones públicas para el análisis objetivo de procesos de contratación.
